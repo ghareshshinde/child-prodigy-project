@@ -1,0 +1,2486 @@
+{
+  "metadata": {
+    "title": "The Child Prodigy Project — Starter Curriculum Seed",
+    "version": "0.1-draft",
+    "status": "Illustrative seed; requires academic, age-suitability and safety review before publication",
+    "ageBands": [
+      "2-3",
+      "3-4",
+      "4-5",
+      "5-6"
+    ],
+    "note": "This is not the complete 48-week curriculum. It seeds 12 weekly themes and 60 activity drafts to test the product's content model. Activities must be reviewed by qualified specialists before use with families."
+  },
+  "pillars": [
+    {
+      "pillarId": "MEM",
+      "name": "Memory and observation"
+    },
+    {
+      "pillarId": "MAT",
+      "name": "Mathematical thinking"
+    },
+    {
+      "pillarId": "LAN",
+      "name": "Language and communication"
+    },
+    {
+      "pillarId": "LOG",
+      "name": "Logic and strategic thinking"
+    },
+    {
+      "pillarId": "SCI",
+      "name": "Scientific thinking"
+    },
+    {
+      "pillarId": "ENG",
+      "name": "Spatial thinking and engineering"
+    },
+    {
+      "pillarId": "CRE",
+      "name": "Creativity and artistic expression"
+    },
+    {
+      "pillarId": "EXE",
+      "name": "Executive function and self-regulation"
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "23-W01",
+      "ageBand": "2-3",
+      "weekNumber": 1,
+      "title": "Senses and everyday discovery",
+      "activities": [
+        {
+          "activityId": "23-W01-A01",
+          "title": "Texture treasure basket",
+          "summary": "Explore a small set of large, safe household objects with different textures under close adult supervision.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "MEM"
+          ],
+          "competencyIds": [
+            "MEM-OBSERVE-01"
+          ],
+          "learningObjective": "Notice, touch and communicate preferences using words, gestures or sounds.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Explore a small set of large, safe household objects with different textures under close adult supervision.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice, touch and communicate preferences using words, gestures or sounds.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W01-A02",
+          "title": "Sound walk",
+          "summary": "Listen together for familiar household or outdoor sounds from a safe location.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Attend to a sound and indicate or name its source.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Listen together for familiar household or outdoor sounds from a safe location.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Attend to a sound and indicate or name its source.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W01-A03",
+          "title": "Big and small objects",
+          "summary": "Compare a few large, non-chokable household objects.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Show or indicate which object is bigger or smaller.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Compare a few large, non-chokable household objects.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Show or indicate which object is bigger or smaller.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W01-A04",
+          "title": "Find the matching pair",
+          "summary": "Offer two pairs of large familiar objects and invite matching.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Match objects by one visible feature.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Offer two pairs of large familiar objects and invite matching.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Match objects by one visible feature.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W01-A05",
+          "title": "Scribble and talk",
+          "summary": "Offer chunky washable crayons and paper with direct supervision.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Make marks and communicate something about them.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Offer chunky washable crayons and paper with direct supervision.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Make marks and communicate something about them.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "23-W02",
+      "ageBand": "2-3",
+      "weekNumber": 2,
+      "title": "Movement, words and routines",
+      "activities": [
+        {
+          "activityId": "23-W02-A01",
+          "title": "Action song pause",
+          "summary": "Sing a familiar action song and pause for the child to anticipate a movement.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Join or anticipate a familiar action.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Sing a familiar action song and pause for the child to anticipate a movement.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Join or anticipate a familiar action.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W02-A02",
+          "title": "Everyday naming basket",
+          "summary": "Name a few familiar large objects during shared play.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Attend to or attempt a familiar word.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Name a few familiar large objects during shared play.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Attend to or attempt a familiar word.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W02-A03",
+          "title": "Put-in and take-out",
+          "summary": "Use a large container and large safe objects to practise placing and removing.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "EXE"
+          ],
+          "competencyIds": [
+            "EXE-OBSERVE-01"
+          ],
+          "learningObjective": "Repeat a simple action with adult support.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use a large container and large safe objects to practise placing and removing.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Repeat a simple action with adult support.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W02-A04",
+          "title": "Roll the soft ball",
+          "summary": "Roll a soft ball back and forth with an adult.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Participate in a reciprocal turn.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Roll a soft ball back and forth with an adult.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Participate in a reciprocal turn.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W02-A05",
+          "title": "Where did it go?",
+          "summary": "Hide a familiar large toy partly under a cloth while the adult remains present.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "MEM"
+          ],
+          "competencyIds": [
+            "MEM-OBSERVE-01"
+          ],
+          "learningObjective": "Search for or reveal the familiar object.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Hide a familiar large toy partly under a cloth while the adult remains present.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Search for or reveal the familiar object.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "23-W03",
+      "ageBand": "2-3",
+      "weekNumber": 3,
+      "title": "Water, nature and care",
+      "activities": [
+        {
+          "activityId": "23-W03-A01",
+          "title": "Watch water pour",
+          "summary": "With adult holding the vessel, pour a small amount of water between containers; supervise continuously.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Notice water moving between containers.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "With adult holding the vessel, pour a small amount of water between containers; supervise continuously.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice water moving between containers.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W03-A02",
+          "title": "Leaf noticing",
+          "summary": "Observe large leaves outdoors without tasting or putting them in the mouth.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Notice a feature such as colour or shape.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Observe large leaves outdoors without tasting or putting them in the mouth.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice a feature such as colour or shape.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W03-A03",
+          "title": "Care for a plant",
+          "summary": "Help an adult water a plant using a small controlled amount.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "EXE"
+          ],
+          "competencyIds": [
+            "EXE-OBSERVE-01"
+          ],
+          "learningObjective": "Participate in a simple care routine.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Help an adult water a plant using a small controlled amount.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Participate in a simple care routine.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W03-A04",
+          "title": "Colour noticing",
+          "summary": "Notice colours in a picture book or large household objects.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Point to or name a familiar colour.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Notice colours in a picture book or large household objects.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Point to or name a familiar colour.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "23-W03-A05",
+          "title": "Nature marks",
+          "summary": "Make a picture inspired by a leaf or flower using crayons, not small loose materials.",
+          "ageBands": [
+            "2-3"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Express an observation through marks.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Make a picture inspired by a leaf or flower using crayons, not small loose materials.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Express an observation through marks.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "34-W01",
+      "ageBand": "3-4",
+      "weekNumber": 1,
+      "title": "Patterns, shapes and sorting",
+      "activities": [
+        {
+          "activityId": "34-W01-A01",
+          "title": "Sort the laundry colours",
+          "summary": "Sort a small set of clean, large clothing items by colour with the parent.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Group objects by one attribute.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Sort a small set of clean, large clothing items by colour with the parent.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Group objects by one attribute.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W01-A02",
+          "title": "Shape hunt at home",
+          "summary": "Find circles and squares in large, safe household objects.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Identify or match a familiar shape.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Find circles and squares in large, safe household objects.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Identify or match a familiar shape.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W01-A03",
+          "title": "Copy a clap pattern",
+          "summary": "Adult claps a simple two-beat pattern for the child to copy.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "MEM"
+          ],
+          "competencyIds": [
+            "MEM-OBSERVE-01"
+          ],
+          "learningObjective": "Attempt to repeat a short auditory pattern.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Adult claps a simple two-beat pattern for the child to copy.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Attempt to repeat a short auditory pattern.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W01-A04",
+          "title": "Build a block tower",
+          "summary": "Build and compare towers using age-safe large blocks.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "ENG"
+          ],
+          "competencyIds": [
+            "ENG-OBSERVE-01"
+          ],
+          "learningObjective": "Try a construction and notice stability.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Build and compare towers using age-safe large blocks.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Try a construction and notice stability.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W01-A05",
+          "title": "Make a shape picture",
+          "summary": "Arrange large paper shapes into a picture and describe it.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Combine shapes to represent an idea.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Arrange large paper shapes into a picture and describe it.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Combine shapes to represent an idea.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "34-W02",
+      "ageBand": "3-4",
+      "weekNumber": 2,
+      "title": "Stories, sounds and expression",
+      "activities": [
+        {
+          "activityId": "34-W02-A01",
+          "title": "Story picture sequence",
+          "summary": "Use three large picture cards from a familiar story and retell together.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Place or describe events in simple order.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use three large picture cards from a familiar story and retell together.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Place or describe events in simple order.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W02-A02",
+          "title": "Beginning sound listening",
+          "summary": "Playfully notice the first sound in familiar words; do not require formal reading.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Notice or imitate a beginning sound.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Playfully notice the first sound in familiar words; do not require formal reading.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice or imitate a beginning sound.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W02-A03",
+          "title": "What changed?",
+          "summary": "Show three familiar objects, hide one while the child watches, then ask what changed.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "MEM"
+          ],
+          "competencyIds": [
+            "MEM-OBSERVE-01"
+          ],
+          "learningObjective": "Recall a visible change.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Show three familiar objects, hide one while the child watches, then ask what changed.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Recall a visible change.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W02-A04",
+          "title": "Feelings faces",
+          "summary": "Look at simple emotion illustrations and talk about how a character might feel.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "EXE"
+          ],
+          "competencyIds": [
+            "EXE-OBSERVE-01"
+          ],
+          "learningObjective": "Name or indicate a basic feeling with support.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Look at simple emotion illustrations and talk about how a character might feel.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Name or indicate a basic feeling with support.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W02-A05",
+          "title": "Make a story ending",
+          "summary": "Pause a familiar story and invite an imaginative ending.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Contribute an idea, word, gesture or drawing.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Pause a familiar story and invite an imaginative ending.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Contribute an idea, word, gesture or drawing.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "34-W03",
+      "ageBand": "3-4",
+      "weekNumber": 3,
+      "title": "Nature detectives",
+      "activities": [
+        {
+          "activityId": "34-W03-A01",
+          "title": "Predict the rolling object",
+          "summary": "Roll two safe objects on a clear, flat surface and notice how they move.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Make or communicate a simple prediction.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Roll two safe objects on a clear, flat surface and notice how they move.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Make or communicate a simple prediction.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W03-A02",
+          "title": "Sink or float with large objects",
+          "summary": "Adult-led demonstration using a basin and large safe objects; constant supervision; empty immediately.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Notice whether an object stays on top or sinks.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Adult-led demonstration using a basin and large safe objects; constant supervision; empty immediately.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice whether an object stays on top or sinks.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W03-A03",
+          "title": "Count the steps",
+          "summary": "Count a few steps together during a walk in a safe area.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Join in counting sequence.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Count a few steps together during a walk in a safe area.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Join in counting sequence.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W03-A04",
+          "title": "Match leaf shapes",
+          "summary": "Match large fallen leaves or printed pictures by visible shape.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Group by a visible feature.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Match large fallen leaves or printed pictures by visible shape.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Group by a visible feature.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "34-W03-A05",
+          "title": "Build a pretend garden",
+          "summary": "Use large blocks or paper to create a garden scene.",
+          "ageBands": [
+            "3-4"
+          ],
+          "pillarIds": [
+            "ENG"
+          ],
+          "competencyIds": [
+            "ENG-OBSERVE-01"
+          ],
+          "learningObjective": "Represent an idea through construction.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use large blocks or paper to create a garden scene.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 10,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Represent an idea through construction.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "45-W01",
+      "ageBand": "4-5",
+      "weekNumber": 1,
+      "title": "Remember, compare and describe",
+      "activities": [
+        {
+          "activityId": "45-W01-A01",
+          "title": "Picture memory tray",
+          "summary": "Show four or five familiar large objects, cover them, and invite recall without pressure.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "MEM"
+          ],
+          "competencyIds": [
+            "MEM-OBSERVE-01"
+          ],
+          "learningObjective": "Recall or identify some objects after a short pause.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Show four or five familiar large objects, cover them, and invite recall without pressure.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Recall or identify some objects after a short pause.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W01-A02",
+          "title": "Pattern train",
+          "summary": "Create a simple AB pattern with large blocks and invite continuation.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Continue a repeating pattern.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a simple AB pattern with large blocks and invite continuation.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Continue a repeating pattern.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W01-A03",
+          "title": "Describe a mystery object",
+          "summary": "Describe a familiar object by touch or sight; never use blindfolds or unsafe objects.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Use one or more descriptive features.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Describe a familiar object by touch or sight; never use blindfolds or unsafe objects.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Use one or more descriptive features.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W01-A04",
+          "title": "Sort by two features",
+          "summary": "Sort large objects by colour and shape with adult modelling.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Attempt classification using two attributes.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Sort large objects by colour and shape with adult modelling.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Attempt classification using two attributes.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W01-A05",
+          "title": "Draw what you noticed",
+          "summary": "Draw an observed object and explain the picture.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Represent an observation and communicate about it.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Draw an observed object and explain the picture.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Represent an observation and communicate about it.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "45-W02",
+      "ageBand": "4-5",
+      "weekNumber": 2,
+      "title": "Stories, numbers and questions",
+      "activities": [
+        {
+          "activityId": "45-W02-A01",
+          "title": "Retell with beginning-middle-end",
+          "summary": "Use three story images and invite a retelling in sequence.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Communicate a simple event sequence.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use three story images and invite a retelling in sequence.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Communicate a simple event sequence.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W02-A02",
+          "title": "Count and compare collections",
+          "summary": "Count small groups of large objects and compare which has more.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Use one-to-one counting with support.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Count small groups of large objects and compare which has more.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Use one-to-one counting with support.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W02-A03",
+          "title": "Ask a science question",
+          "summary": "Observe a familiar plant and invite the child to ask what they wonder.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Generate or choose a question.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Observe a familiar plant and invite the child to ask what they wonder.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Generate or choose a question.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W02-A04",
+          "title": "Plan a pretend shop",
+          "summary": "Set up a pretend shop with large play items and take turns.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "EXE"
+          ],
+          "competencyIds": [
+            "EXE-OBSERVE-01"
+          ],
+          "learningObjective": "Follow a simple role and sequence.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Set up a pretend shop with large play items and take turns.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Follow a simple role and sequence.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W02-A05",
+          "title": "Design a story character",
+          "summary": "Create a character from paper and drawing materials.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Make choices and describe a character.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a character from paper and drawing materials.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Make choices and describe a character.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "45-W03",
+      "ageBand": "4-5",
+      "weekNumber": 3,
+      "title": "Build, test and improve",
+      "activities": [
+        {
+          "activityId": "45-W03-A01",
+          "title": "Bridge for toy animals",
+          "summary": "Build a short bridge from large blocks or folded card; adult handles any cutting.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "ENG"
+          ],
+          "competencyIds": [
+            "ENG-OBSERVE-01"
+          ],
+          "learningObjective": "Try a design and revise after observing stability.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Build a short bridge from large blocks or folded card; adult handles any cutting.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Try a design and revise after observing stability.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W03-A02",
+          "title": "Which ramp is steeper?",
+          "summary": "Use a low, stable ramp and a large toy; compare movement with adult supervision.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Notice a difference and communicate an observation.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use a low, stable ramp and a large toy; compare movement with adult supervision.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Notice a difference and communicate an observation.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W03-A03",
+          "title": "Sequence a daily routine",
+          "summary": "Arrange picture cards for a familiar routine.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Order a few familiar steps.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Arrange picture cards for a familiar routine.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Order a few familiar steps.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W03-A04",
+          "title": "Measure with blocks",
+          "summary": "Compare the length of safe objects using large blocks as informal units.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Use repeated units to compare length.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Compare the length of safe objects using large blocks as informal units.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Use repeated units to compare length.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "45-W03-A05",
+          "title": "Explain your design",
+          "summary": "Invite the child to describe what they built and one change they made.",
+          "ageBands": [
+            "4-5"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Communicate a design choice.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Invite the child to describe what they built and one change they made.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Communicate a design choice.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "56-W01",
+      "ageBand": "5-6",
+      "weekNumber": 1,
+      "title": "Early literacy and mathematical ideas",
+      "activities": [
+        {
+          "activityId": "56-W01-A01",
+          "title": "Sound hunt",
+          "summary": "Listen for a target beginning sound in familiar words and pictures.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Identify or attempt the target sound in familiar words.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Listen for a target beginning sound in familiar words and pictures.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Identify or attempt the target sound in familiar words.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W01-A02",
+          "title": "Make a number path",
+          "summary": "Create a number path with large cards and move a counter along it.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Connect number sequence with movement.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a number path with large cards and move a counter along it.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Connect number sequence with movement.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W01-A03",
+          "title": "Story sequencing",
+          "summary": "Arrange four story images and explain what happened first and next.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Retell events in a meaningful sequence.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Arrange four story images and explain what happened first and next.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Retell events in a meaningful sequence.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W01-A04",
+          "title": "Logic clues",
+          "summary": "Use simple clues about familiar objects, one feature at a time.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Use a clue to identify an object.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Use simple clues about familiar objects, one feature at a time.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Use a clue to identify an object.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W01-A05",
+          "title": "Create a word picture",
+          "summary": "Draw an object and attempt a label or dictated caption.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Connect spoken language with a representation.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Draw an object and attempt a label or dictated caption.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Connect spoken language with a representation.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "56-W02",
+      "ageBand": "5-6",
+      "weekNumber": 2,
+      "title": "Investigate the world",
+      "activities": [
+        {
+          "activityId": "56-W02-A01",
+          "title": "Plant observation journal",
+          "summary": "Observe a plant over several days and draw or dictate changes.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Record an observable change over time.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Observe a plant over several days and draw or dictate changes.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Record an observable change over time.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W02-A02",
+          "title": "Shadow noticing",
+          "summary": "Notice shadows outdoors with adult supervision and never look at the sun.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "SCI"
+          ],
+          "competencyIds": [
+            "SCI-OBSERVE-01"
+          ],
+          "learningObjective": "Describe that shadows change with position or light.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Notice shadows outdoors with adult supervision and never look at the sun.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Describe that shadows change with position or light.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W02-A03",
+          "title": "Classify and explain",
+          "summary": "Sort safe household objects and explain the sorting rule.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LOG"
+          ],
+          "competencyIds": [
+            "LOG-OBSERVE-01"
+          ],
+          "learningObjective": "Apply and explain a classification rule.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Sort safe household objects and explain the sorting rule.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Apply and explain a classification rule.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W02-A04",
+          "title": "Measure a paper bridge",
+          "summary": "Compare bridge lengths using a consistent non-standard unit.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "MAT"
+          ],
+          "competencyIds": [
+            "MAT-OBSERVE-01"
+          ],
+          "learningObjective": "Use repeated units to compare length.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Compare bridge lengths using a consistent non-standard unit.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Use repeated units to compare length.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W02-A05",
+          "title": "Build a habitat model",
+          "summary": "Create a simple animal habitat from safe reused materials.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "ENG"
+          ],
+          "competencyIds": [
+            "ENG-OBSERVE-01"
+          ],
+          "learningObjective": "Connect design choices to an animal need.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a simple animal habitat from safe reused materials.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Connect design choices to an animal need.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    },
+    {
+      "themeId": "56-W03",
+      "ageBand": "5-6",
+      "weekNumber": 3,
+      "title": "Plan, create and reflect",
+      "activities": [
+        {
+          "activityId": "56-W03-A01",
+          "title": "Plan a mini project",
+          "summary": "Choose a simple build or art task and draw or discuss a three-step plan.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "EXE"
+          ],
+          "competencyIds": [
+            "EXE-OBSERVE-01"
+          ],
+          "learningObjective": "Follow or adapt a simple plan.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Choose a simple build or art task and draw or discuss a three-step plan.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Follow or adapt a simple plan.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W03-A02",
+          "title": "Make a rhythm pattern",
+          "summary": "Create a short clap or instrument pattern and invite repetition.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "CRE"
+          ],
+          "competencyIds": [
+            "CRE-OBSERVE-01"
+          ],
+          "learningObjective": "Create and repeat a simple rhythm.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a short clap or instrument pattern and invite repetition.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Create and repeat a simple rhythm.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W03-A03",
+          "title": "Test a paper structure",
+          "summary": "Fold and test paper structures using lightweight objects; adult supervises.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "ENG"
+          ],
+          "competencyIds": [
+            "ENG-OBSERVE-01"
+          ],
+          "learningObjective": "Compare two designs and explain an observation.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Fold and test paper structures using lightweight objects; adult supervises.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Compare two designs and explain an observation.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W03-A04",
+          "title": "Make a mini book",
+          "summary": "Create a short book with drawings and child-dictated or emerging text.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Communicate a sequence across pages.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Create a short book with drawings and child-dictated or emerging text.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Communicate a sequence across pages.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        },
+        {
+          "activityId": "56-W03-A05",
+          "title": "Show and tell a solution",
+          "summary": "Explain a challenge, the attempt and what changed.",
+          "ageBands": [
+            "5-6"
+          ],
+          "pillarIds": [
+            "LAN"
+          ],
+          "competencyIds": [
+            "LAN-OBSERVE-01"
+          ],
+          "learningObjective": "Describe a process and reflect on a revision.",
+          "materials": [
+            "Common household materials as described in the parent steps"
+          ],
+          "preparation": "Parent checks materials and environment before inviting the child.",
+          "parentSteps": [
+            "Explain a challenge, the attempt and what changed.",
+            "Invite the child to participate at their own pace.",
+            "Use open-ended conversation; stop if the child is uncomfortable."
+          ],
+          "childPrompt": "What do you notice? Would you like to try another way?",
+          "durationMinutes": 15,
+          "setting": "either",
+          "screenRequirement": "none",
+          "safetyNotes": "Adult supervision required. Check material size, cleanliness and suitability. Keep small objects, water and tools inaccessible unless directly supervised. Stop if the child is uncomfortable.",
+          "supervisionLevel": "close adult supervision",
+          "easierVariation": "Reduce the number of objects or steps; model the activity and accept pointing, gestures or partial participation.",
+          "challengeVariation": "Invite the child to explain a choice, change one feature or try the idea in a different context.",
+          "observableEvidence": "Describe a process and reflect on a revision.",
+          "parentReflectionPrompt": "What did the child notice, try, say or show? What support was helpful?",
+          "contentStatus": "draft",
+          "reviewerId": null,
+          "reviewedAt": null,
+          "version": 1,
+          "sourceNotes": "Illustrative activity draft authored for prototype testing; not a validated developmental assessment."
+        }
+      ]
+    }
+  ]
+}

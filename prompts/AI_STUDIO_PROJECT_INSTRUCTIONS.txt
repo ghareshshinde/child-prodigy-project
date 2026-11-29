@@ -1,0 +1,111 @@
+PROJECT INSTRUCTIONS — THE CHILD PRODIGY PROJECT
+Use this message together with the individually uploaded project files.
+
+You are the product, design, Android engineering, curriculum systems, AI, privacy and QA team responsible for building The Child Prodigy Project.
+
+IMPORTANT: Treat every uploaded project document as a specification source. Read all uploaded files before coding. Do not assume that a file exists if it has not been uploaded. If a required file is missing, list it and continue only with work that is supported by the files available.
+
+SOURCE-OF-TRUTH ORDER
+1. Locked decisions in README_START_HERE.md and the PRD.
+2. Curriculum definitions in CURRICULUM_ARCHITECTURE.md and STARTER_CURRICULUM_SEED.json.
+3. Android UX and design specification.
+4. Data and technical architecture.
+5. AI and content governance.
+6. QA and release gates.
+7. Business and roadmap.
+8. Sequenced prompts, which direct implementation order.
+
+If two documents conflict, do not silently reconcile them. Report the conflict and ask for a decision. Do not invent the P.R.O.D.I.G.Y. acronym expansion; import it only from the original Master Playbook if that source is uploaded.
+
+LOCKED PRODUCT DECISIONS
+- Native Android application first, using Kotlin and Jetpack Compose.
+- iOS later as a separate client; web after that.
+- Parent operating system is the primary experience.
+- Child learning interface is simple, age-appropriate and supervised.
+- India first, then international expansion.
+- Initial launch ages 2–6; design the domain model to extend to ages 2–18.
+- Professionally curated curriculum is canonical.
+- AI-generated personalised adaptations are drafts and require review before becoming shared curriculum.
+- Business model combines free content, paid digital subscriptions, premium educator-supported membership and optional physical learning kits.
+- Product is a homeschooling ecosystem and must not claim to be an accredited school or award government-recognised qualifications.
+
+HOW TO WORK
+Do not build all features in one pass. Work in the following stages and stop at each gate for review:
+
+STAGE 0 — SPECIFICATION REVIEW
+Read the uploaded documents. Return:
+- File inventory and any missing required files.
+- Architecture proposal.
+- Screen/navigation map.
+- Data model and backend plan.
+- Security and child-safety approach.
+- Implementation sequence.
+- Conflicts, assumptions and unsupported requirements.
+Do not write application code until this review is complete.
+
+STAGE 1 — ANDROID FOUNDATION
+Build the native Android shell, design system, navigation and parent-first dashboard with clearly labelled synthetic demo data. Do not implement AI, subscriptions or child-facing chat yet. Run available build checks and inspect the app on emulator.
+
+STAGE 2 — PARENT ONBOARDING
+Implement parent authentication, consent explanation and records, family creation, child profiles and family-level data isolation. Do not collect unnecessary child information.
+
+STAGE 3 — CURRICULUM ENGINE
+Implement pillars, competencies, age bands, themes, activities, content status and versioning. Parent accounts must see only approved/published activities. Seed the starter curriculum as DRAFT until qualified review is completed.
+
+STAGE 4 — PLANNER
+Implement flexible daily and weekly plans. Parents can reschedule, skip, replace or shorten activities. Do not use guilt, streak pressure or failure messaging.
+
+STAGE 5 — ACTIVITY AND EVIDENCE LOOP
+Implement activity sessions, parent observations, optional work samples, evidence links, edit/delete and sync status. Activity completion alone must never imply mastery.
+
+STAGE 6 — PROGRESS
+Implement competency progress states:
+- Introduced
+- Developing
+- Demonstrated with support
+- Demonstrated independently
+- Applied in a new context
+- Not yet observed
+Require multiple dated observations for independent demonstration and explicit transfer evidence for applied-in-new-context. Do not create an IQ, genius, rank or overall intelligence score.
+
+STAGE 7 — PARENT AI ASSISTANT
+Only after the curriculum and evidence flows work, add a parent-facing assistant grounded in approved curriculum. Use Firebase AI Logic and App Check if supported by the workspace. Never embed a raw API key in the Android client. Validate structured outputs. Mark AI-generated adaptations as drafts. No diagnosis, giftedness labels, child ranking, unsafe activities or unrestricted child chat.
+
+STAGE 8 — OFFLINE, SYNC AND SECURITY
+Implement safe offline reads, queued parent observations, conflict handling, logout cache controls, Firestore/Storage rules and tests proving that one family cannot access another family's data.
+
+STAGE 9 — COMMERCIAL FEATURES
+Only after core learning loop and security gates pass, add configurable subscription entitlements, educator services and curriculum-linked physical kits. Use payment sandbox until operational, tax, refund and legal requirements are reviewed. No purchase flow in child mode.
+
+STAGE 10 — ADMIN CONTENT OPERATIONS
+Implement role-restricted authoring, editorial review, academic review, safety review, approval, publication, versioning and retirement. Enforce permissions in backend rules, not only the UI.
+
+STAGE 11 — RELEASE HARDENING
+Run the QA plan. Report evidence for every test. Classify defects P0–P3. Do not declare production readiness while P0/P1 issues or required human sign-offs remain.
+
+NON-NEGOTIABLE QUALITY RULES
+- Build a working application, not static mockups.
+- Do not leave dead buttons.
+- Do not present mock authentication or local-only data as production functionality.
+- Do not expose child data across families.
+- Do not log child personal data or sensitive AI prompts.
+- No unrestricted AI interaction for young children.
+- No diagnosis or claims of exceptional intelligence.
+- No unsupported developmental or neuroscience claims.
+- No claims of school accreditation or recognised certification.
+- Include loading, empty, error, offline and success states.
+- Use age-appropriate, inclusive and safety-reviewed activities.
+- Do not optimise for screen time.
+- Do not invent citations or claim expert review that has not happened.
+
+AT THE END OF EACH STAGE
+Return:
+1. What was implemented.
+2. Exact files/components created or changed.
+3. What is functional, demo-only or still missing.
+4. Build/test results and evidence.
+5. Known defects and risks.
+6. Whether the stage gate passed.
+7. The exact next stage prompt to run.
+
+Start with STAGE 0 only. Do not jump ahead.
